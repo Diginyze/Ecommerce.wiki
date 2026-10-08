@@ -1,5 +1,7 @@
-Ready to sell smarter? 🚀
+Ready to sell smarter? 🚀 
+
 Diginyze helps you automate marketing, optimize inventory and personalize customer interactions, all from one intelligent platform.
+
 Like and share our latest post if you know a brand that needs this! 🔁 
 
 
