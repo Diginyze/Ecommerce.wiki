@@ -10,4 +10,4 @@ Explore how Diginyze approaches AI commerce: https://www.diginyze.com/ai-commerc
 
 **What do you think is the biggest benefit of AI in eCommerce: automation or personalization?**
 
-Youtube : https://about.me/diginyze
+Youtube : https://youtu.be/UaD0Rsf4gQo
