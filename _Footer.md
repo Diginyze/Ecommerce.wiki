@@ -9,3 +9,5 @@ AI-powered eCommerce is creating new opportunities for businesses to improve eff
 Explore how Diginyze approaches AI commerce: https://www.diginyze.com/ai-commerce/
 
 **What do you think is the biggest benefit of AI in eCommerce: automation or personalization?**
+
+Youtube : https://about.me/diginyze
